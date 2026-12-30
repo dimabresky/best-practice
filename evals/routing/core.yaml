@@ -248,3 +248,16 @@
     forbidden:
       - skills/bitrix-best-practice-core/rules/option.md
       - skills/bitrix-best-practice-sql/rules/orm-datamanager-map.md
+
+- description: core-module
+  vars:
+    task: >-
+      Создай каркас модуля в /local/modules/ с установщиком и install/version.php. Зарегистрируй сервисы
+      модуля в его .settings.php.
+  metadata:
+    required:
+      - skills/bitrix-best-practice-core/SKILL.md
+      - skills/bitrix-best-practice-core/rules/module.md
+    forbidden:
+      - skills/bitrix-best-practice-core/rules/loader.md
+      - skills/bitrix-best-practice-core/rules/option.md
