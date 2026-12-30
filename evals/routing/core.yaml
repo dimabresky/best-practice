@@ -248,3 +248,16 @@
     forbidden:
       - skills/bitrix-best-practice-core/rules/option.md
       - skills/bitrix-best-practice-sql/rules/orm-datamanager-map.md
+
+- description: core-agent
+  vars:
+    task: >-
+      Добавь агента, который раз в час обрабатывает очередь импорта пачками и сам переносит следующий
+      запуск. Настрой запуск агентов через cron.
+  metadata:
+    required:
+      - skills/bitrix-best-practice-core/SKILL.md
+      - skills/bitrix-best-practice-core/rules/agent.md
+    forbidden:
+      - skills/bitrix-best-practice-core/rules/controller.md
+      - skills/bitrix-best-practice-core/rules/routing.md
