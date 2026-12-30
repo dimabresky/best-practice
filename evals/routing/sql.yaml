@@ -103,3 +103,16 @@
     forbidden:
       - skills/bitrix-best-practice-sql/rules/orm-persistence-write.md
       - skills/bitrix-best-practice-sql/rules/transactions.md
+
+- description: sql-highloadblock
+  vars:
+    task: >-
+      Прочитай записи Highload-блока по его имени через скомпилированный DataManager. Не используй
+      захардкоженный ID блока и сырой SQL по его таблице.
+  metadata:
+    required:
+      - skills/bitrix-best-practice-sql/SKILL.md
+      - skills/bitrix-best-practice-sql/rules/orm-highloadblock.md
+    forbidden:
+      - skills/bitrix-best-practice-sql/rules/orm-datamanager-map.md
+      - skills/bitrix-best-practice-sql/rules/transactions.md
